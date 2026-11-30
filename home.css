@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #2a7a2a;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 22px;
+    margin-right: auto;
+}
+
+/* HOMEPAGE TWO-COLUMN LAYOUT */
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+/* LEFT IMAGE */
+.home-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.home-img {
+    width: 350px;
+    height: auto;
+}
+
+/* RIGHT TEXT */
+.home-right {
+    flex: 1;
+    text-align: left;
+}
+
+.home-right h1 {
+    font-size: 45px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.home-right h1 span {
+    color: #2a7a2a;
+}
+
+.home-right p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.btn-main {
+    background: #2a7a2a;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: #1e5c1e;
+}

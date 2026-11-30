@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Products{% if selected_category %} - {{ selected_category }}{% endif %}</h2>
+
+  <form method="get" class="search">
+    <input type="hidden" name="category" value="{{ selected_category }}">
+    <input name="q" placeholder="Search product..." value="{{ q }}">
+    <button type="submit">Search</button>
+  </form>
+
+  <div class="grid">
+    {% for p in products %}
+      <div class="card">
+        <img src="{{ url_for('static', filename='images/' + p[2]) }}" alt="{{ p[1] }}">
+        <h3>{{ p[1] }}</h3>
+        <p>1-Pack ₹{{ p[3] }} | 2-Pack ₹{{ p[4] }}</p>
+        <form method="post" action="{{ url_for('add_to_cart') }}">
+          <input type="hidden" name="product_id" value="{{ p[0] }}">
+          <label>Pack</label>
+          <select name="pack_type">
+            <option value="1">1-Pack</option>
+            <option value="2">2-Pack</option>
+          </select>
+          <label>Qty</label>
+          <input type="number" name="quantity" min="1" value="1" required>
+          <button class="btn" type="submit">Add to Cart</button>
+        </form>
+      </div>
+    {% endfor %}
+  </div>
+{% endblock %}

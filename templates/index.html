@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="hero">
+    <img src="{{ url_for('static', filename='images/basket_bazaar.jpg') }}" alt="Basket" class="hero-img">
+    <div>
+      <h1>Welcome to Basket Bazaar</h1>
+      <p>Shop groceries easily. Register, login, browse categories and place order.</p>
+      <p>
+        <a class="btn" href="{{ url_for('register') }}">Register</a>
+        <a class="btn" href="{{ url_for('categories') }}">Shop Now</a>
+      </p>
+    </div>
+  </section>
+{% endblock %}

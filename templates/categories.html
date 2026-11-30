@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Categories</h2>
+  <div class="grid">
+    {% for c in categories %}
+      <a class="card" href="{{ url_for('products') }}?category={{ c }}">{{ c }}</a>
+    {% endfor %}
+  </div>
+{% endblock %}

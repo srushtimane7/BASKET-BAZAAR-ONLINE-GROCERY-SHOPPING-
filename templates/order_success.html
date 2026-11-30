@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Order Placed</h2>
+  {% if order %}
+    <p>Order ID: {{ order[0] }}</p>
+    <p>Amount: ₹{{ order[1] }}</p>
+    <p>Date: {{ order[2] }}</p>
+    <h3>Items</h3>
+    <ul>
+    {% for it in items %}
+      <li>{{ it[2] }} - Qty: {{ it[0] }} - ₹{{ it[1] }}</li>
+    {% endfor %}
+    </ul>
+  {% else %}
+    <p>Your order is confirmed.</p>
+  {% endif %}
+  <a class="btn" href="{{ url_for('categories') }}">Continue Shopping</a>
+{% endblock %}

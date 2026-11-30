@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Checkout</h2>
+  <p>Subtotal: ₹{{ subtotal }}</p>
+  <p>GST: ₹{{ gst }}</p>
+  <p>Total: ₹{{ total }}</p>
+  <form method="post">
+    <button class="btn" type="submit">Confirm & Place Order</button>
+  </form>
+{% endblock %}
